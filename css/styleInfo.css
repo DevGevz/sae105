@@ -1,0 +1,100 @@
+:root{
+    --color1: #05bcd1; 
+    --color2: #f1feff;
+    --color3: #0a444c; 
+    --color4: #d8134e;
+    --color5: #4b0173;
+    --color6: #ffb10b;
+}
+
+h3{
+    text-align: right;
+    color: white;
+    background-color: #ffb10b;
+    padding: 10px;
+    font-size: 1.5rem;
+    border-radius: 25px;
+}
+
+span{
+    color:var(--color1);
+    font-weight: 900;
+    padding: 5px 20px;
+}
+
+.ListeArrets{
+    display: none;
+    overflow-x: scroll;
+    -ms-overflow-style: none;
+    scrollbar-width: none; 
+    cursor:text;
+    padding: 25px;
+}
+.ListeArrets::-webkit-scrollbar{
+    display: none;    
+}
+.Title{
+    font-weight: 900;
+    font-size: 0.9rem;
+    color:white;
+    padding:1px 25px;
+    border: 2px solid rgb(0, 0, 0);
+    margin-top: 2px;
+}
+
+.arret{
+    /* height: 50px; */
+    display: flex;
+    align-items: center;
+    color:white;
+}
+
+.actif{
+    display: block;
+    border-top: 2px solid white;
+    box-shadow: 10px 0 25px white;
+}
+
+#ListeArretLigne{
+    display: flex;
+    flex-direction: column;
+    margin-inline: 80px;
+}
+
+#totalligne{
+    color:  var(--color3);
+}
+
+#nbarret{
+    color:  var(--color4);
+}
+
+#nbmoyen{
+    color:  var(--color5);
+}
+
+#longueur{
+    color:  var(--color3);
+}
+
+#liste{
+    color:  var(--color6);
+    text-align: center;
+    font-size: 3rem;
+    padding-top: 25px;
+}
+
+#heure{
+    color:  var(--color5);
+}
+
+#imagebus{
+    width: 1000px;
+    height: 600px;
+    margin-inline: auto;
+    display: flex;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    border-radius: 25px;
+    box-shadow: 10px 0 75px var(--color6) ;
+}

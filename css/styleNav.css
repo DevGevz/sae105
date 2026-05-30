@@ -1,0 +1,127 @@
+:root{
+    --color1: #05bcd1; 
+    --color2: #e3f8ff4f;
+    --color3: #0a444c; 
+    --color4: #d8134e;
+    --color5: #4b0173;
+    --color6: #ffb10b;
+  }
+  
+body{
+    background-color:#f0fbffcc;
+    margin: 0px;
+}
+
+
+header{
+  display: flex;
+  text-align: center;
+  flex-direction: column;
+}
+
+nav{
+  margin-top: -70px;
+}
+ul {
+  display: flex;
+  margin-inline: auto;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+li {
+  list-style-type: none;
+}
+
+a{
+    background: var(--color1);
+    padding: 10px 75px;
+    border-radius: 15px;
+    color: white;
+    text-decoration: none;
+    font-size: 1.3rem;
+    flex-grow: 1;  
+}
+h1 {
+  color: var(--color1);
+  background-color: var(--color2);
+  text-align: center;
+  font-size: 1.25rem;
+  padding: 25px 10px;
+}
+
+h2 {
+  color: white;
+  background-color: var(--color1);
+  text-align: center;
+  font-size: 6rem;
+  padding: 25px 0;
+  margin-top: -10px;
+}
+
+
+#lien1, #lien4{
+  background: var(--color3);
+}
+
+#lien2, #lien5{
+  background: var(--color4);
+}
+
+#lien3{
+  background: var(--color5);
+}
+
+.entete{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+img{
+  height: 50px;
+  width: 125px;
+}
+
+main{
+    border-radius: 25px;
+    position: relative;
+    margin-top: 15vh;
+    border: 8px solid var(--color6);
+    padding: 180px 80px 80px 80px;  
+    margin-inline: 40px;
+}
+
+.bloc{
+    position: absolute;
+    top: -60px;
+    right: -8px;
+    width: 800px;
+    clip-path: polygon(39% 0, 100% 0%, 100% 100%, 0% 100%);
+    text-align: center;
+    background-color: var(--color6);
+    color: white;
+    border-radius: 25px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.title{
+    font-size: 4rem;
+    padding-right: 100px;
+  }
+
+  .tableau{
+    padding-top: 50px;
+  }
+
+footer{
+  color: white;
+  background-color : var(--color1);
+  text-align: center;
+  font-size: 1rem;
+  margin-top: 5vh;
+  padding: 25px;     
+}

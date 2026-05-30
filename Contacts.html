@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="./css/styleNav.css">
+    <link rel="stylesheet" href="./css/styleContacts.css">
+    <link rel="icon" href="./img/bus.png">
+</head>
+<body>
+    <header>
+        <div class="entete">
+            <img src="./img/Logostan.png" alt="logo stan">
+            <h1>Le réseau de transport de la métropole du grand Nancy</h1>
+            <img src="./img/logonancy.png" alt="logo métropole grand nancy">
+        </div>
+        <h2>Reseaux stan</h2>
+        <nav>
+            <ul>
+                <li><a href="./index.html" id="lien1">Accueil</a></li>
+                <li><a href="./Informations.html" id="lien2">Informations lignes</a></li>
+                <li><a href="./Carte.html" id="lien3">Carte</a></li>
+                <li><a href="./aPropos.html" id="lien4">A propos</a></li>
+                <li><a href="./Contacts.html" id="lien5">Contacts</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="bloc">
+            <h3 class="title">Contact</h3>
+        </div>
+        <h3>Inscription</h3>
+        <form action="https://webetu.iutnc.univ-lorraine.fr/www/guenego5/mmi/cible.php" method="post">
+            <fieldset>
+                <legend>Informations personnelles</legend>
+                <div class="ligne">
+                    <div class="PrenomField">
+                        <div class="largeurfixe">
+                            <label for="prenom">Prénom<span class="red">*</span></label>
+                        </div>
+                        <input type="text" name="Prenom" id="prenom" required>
+                    </div>
+                    <div class="NomFamilleField">
+                        <div class="largeurfixe">
+                            <label for="nom">Nom de famille<span class="red">*</span></label>
+                        </div>
+                        <input type="text" name="Nom" id="nom" required>
+                    </div>
+                </div>
+                <div class="ligne">
+                    <div class="EmailField">
+                        <div class="largeurfixe">
+                            <label for="email">Courriel<span class="red">*</span></label>
+                        </div>
+                        <input type="email" name="email" id="email" required>
+                    </div>
+                    <div class="MdpField">
+                        <div class="largeurfixe">
+                            <label for="pswd">Mot de passe<span class="red">*</span></label>
+                        </div>
+                        <input type="password" maxlength="12" id="pswd" required>
+                    </div>
+                    <div class="Verifier">
+                        <div class="largeurfixe">
+                            <label for="cpswd">Vérifier le mot de passe<span class="red">*</span></label>
+                        </div>
+                        <input type="password" maxlength="12" placeholder="Recopiez votre mot de passe" id="cpswd" required>
+                    </div>
+                </div>
+                <div class="BirthField">
+                    <div class="largeurfixe">
+                        <label for="birth">Date de naissance</label>
+                    </div>
+                    <input type="date" name="birth" id="birth">
+                </div>
+                <div class="CGUField">
+                    <input type="checkbox" name="CU" id="cu" required>
+                    <label for="cu">
+                        <span class="red">*</span>J'ai lu et j'accepte les
+                        <span class="linkFake">conditions d'utilisation</span> et la 
+                        <span class="linkFake">politique de confidentialité</span>.
+                    </label>
+                </div>
+                <button id="Inscription" type="submit">S'inscrire</button>
+            </fieldset>
+        </form>
+        <h3>Connexion</h3>
+        <form action="https://webetu.iutnc.univ-lorraine.fr/www/guenego5/mmi/cible.php" method="post">
+            <fieldset>
+                <legend>Vos informations</legend>
+                <div>
+                    <div>
+                        <label for="Identifiants">Identifiants<span class="red">*</span></label>
+                    </div>
+                    <input type="text" placeholder="Saisissez votre adresse mail" name="Identifiants" id="Identifiants" required>
+                </div>
+                <div>
+                    <div>
+                        <label for="passe">Mot de passe<span class="red">*</span></label>
+                    </div>
+                    <input type="text" name="passe" id="passe" required>
+                </div>
+                <button id="Connexion" type="submit">Se connecter</button>
+            </fieldset>
+        </form>
+        <h3>Contacter</h3>
+        <form action="https://webetu.iutnc.univ-lorraine.fr/www/guenego5/mmi/cible.php" method="post">
+            <fieldset>
+                <legend>Contacter</legend>
+                <div>
+                    <div>
+                        <label for="msg">Besoin de nous contacter ? Envoyez-nous un message.</label>
+                    </div>
+                    <textarea name="msg" id="msg" cols="60" rows="6" placeholder="Écrivez-nous votre demande."></textarea>
+                </div>
+                <button id="Envoi" type="submit">Envoyer</button>
+            </fieldset>
+        </form>
+        <div id="bulle">
+            <h3 class="title2">Nos informations</h3>
+            <p>
+                03 83 30 08 08 <br>
+                2 place de la république, 54000 Nancy <br>
+                Du lundi au samedi de 7h à 19h30 et le dimanche de 12h30 à 19h30
+            </p>
+        </div>
+    </main>
+    <footer>
+        &copy; Site réalisé par Chinggis STEMPF et Amélie PIERRE--DELACROIX
+    </footer>
+</body>
+</html>

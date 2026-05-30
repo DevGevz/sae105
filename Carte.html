@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carte</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+          integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+          crossorigin="">
+    <link rel="stylesheet" href="./css/styleNav.css">
+    <link rel="stylesheet" href="./css/styleCarte.css">
+    <link rel="icon" href="./img/bus.png">
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+            crossorigin=""></script>
+</head>
+<body>
+    <header>
+        <div class="entete">
+            <img src="./img/Logostan.png" alt="logo stan">
+            <h1>Le réseau de transport de la métropole du grand Nancy</h1>
+            <img src="./img/logonancy.png" alt="logo métropole grand nancy">
+        </div>
+        <h2>Reseaux stan</h2>
+        <nav>
+            <ul>
+                <li><a href="./index.html" id="lien1">Accueil</a></li>
+                <li><a href="./Informations.html" id="lien2">Informations lignes</a></li>
+                <li><a href="./Carte.html" id="lien3">Carte</a></li>
+                <li><a href="./aPropos.html" id="lien4">A propos</a></li>
+                <li><a href="./Contacts.html" id="lien5">Contacts</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="bloc">
+            <h3 class="title">Carte</h3>
+        </div>
+        <div id="map"></div>
+        <h3>Insérez ou lisez les coordonnées de la carte</h3>
+        <fieldset>
+            <legend>Coordonnées</legend>
+            <label for="inputlongitude">Longitude</label>
+            <input id="inputlongitude" name="Longitude">
+            <label for="inputlatitude">Latitude</label>
+            <input id="inputlatitude" name="Latitude">
+            <br>
+            <button id="submit">Chercher</button>
+        </fieldset>
+        <h3>Informations de l'arrêt sélectionné</h3>
+        <h4 class="premier">Nom de l'arrêt : <span id="NomArret">---</span></h4>
+        <h4 class="deux">Ligne : <span id="Ligne">---</span></h4>
+        <h4 class="un">Direction : <span id="Direction">---</span></h4>
+        <h4 class="deux">Prochain passage : <span id="ProchainPassage">---</span></h4>
+    </main>
+    <script src="./js/scriptMap.js" ></script>
+    <footer>
+        &copy; Site réalisé par Chinggis STEMPF et Amélie PIERRE--DELACROIX
+    </footer>
+
+    
+</body>
+</html>

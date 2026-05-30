@@ -1,0 +1,86 @@
+:root{
+    --color1: #05bcd1; 
+    --color2: #e3f8ff4f;
+    --color3: #0a444c; 
+    --color4: #d8134e;
+    --color5: #4b0173;
+    --color6: #ffb10b;
+}
+
+#map{
+            height: 500px;
+            width: 100%;
+            border-radius: 25px;
+            box-shadow: 
+            10px 10px 2px var(--color6), 
+            -10px -10px 2px var(--color6), 
+            10px -10px 2px var(--color6),
+            -10px 10px 2px var(--color6);
+        }
+
+legend{
+    color: var(--color6);
+}
+
+fieldset{
+    color: var(--color1);
+    padding: 50px;
+    border-radius: 25px;
+    border-color: var(--color6);
+    margin-inline: 80px;
+    margin-top: 90px;
+}
+
+input{
+    width: 180px;
+    margin-top: 10px;
+    background: transparent;
+    border: var(--color1) 1px solid;
+    border-radius: 25px;
+    padding: 10px;
+    margin-bottom: 40px;
+}
+
+button{
+    width: 150px;
+    font-size: 1.25rem;
+    margin-top: 10px;
+    background: white;
+    color: var(--color1);
+    border: var(--color1) 1px solid;
+    border-radius: 25px;
+    padding: 10px;
+    margin-bottom: 40px;
+}
+
+label{
+    color: var(--color6);
+}
+
+h3:not(.title){
+    color: var(--color6);
+    font-size: 2rem;
+    margin-top: 90px;
+}
+
+h4{
+    margin-left: 80px;
+}
+
+.premier{
+    color: var(--color5);
+    font-size: 1.15rem;
+    margin-top: 20px;
+}
+#Direction{
+    color: red;
+}
+.un{
+    color: var(--color5);
+    font-size: 1.15rem;
+}
+
+.deux{
+    color: var(--color3);
+    font-size: 1.15rem;
+}

@@ -1,0 +1,117 @@
+:root{ 
+    --color1: #05bcd1; 
+    --color2: #f1feff;
+    --color3: #0a444c; 
+    --color4: #d8134e;
+    --color5: #4b0173;
+    --color6: #ffb10b;
+}
+
+body{
+    margin: 0px;
+}
+
+.ligne{
+    display: flex;
+    gap: 20px;
+}
+
+.linkFake{
+    color: blue;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+input{
+    width: 180px;
+    margin-top: 10px;
+    background: transparent;
+    border: var(--color1) 1px solid;
+    border-radius: 25px;
+    padding: 10px;
+    margin-bottom: 40px;
+}
+
+textarea{
+    width: 800px;
+    margin-top: 10px;
+    background: transparent;
+    border: var(--color1) 1px solid;
+    border-radius: 25px;
+    padding: 10px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+button{
+    width: 150px;
+    font-size: 1.25rem;
+    margin-top: 10px;
+    background: white;
+    color: var(--color1);
+    border: var(--color1) 1px solid;
+    border-radius: 25px;
+    padding: 10px;
+    margin-bottom: 40px;
+    margin-left: 400px;
+}
+
+.CGUField{
+    text-align: left;
+    margin-left: -70px;
+}
+
+
+
+
+
+.red{
+    color: red;
+}
+
+#bulle{
+
+    color: white;
+    background-color: #ffb10b;
+    font-size: 1.5rem;
+    width: 400px;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+}
+
+main{
+    position: relative;
+    padding-bottom:45vh ;
+}
+
+fieldset{
+    color: var(--color1);
+    padding: 50px;
+    border-radius: 25px;
+    border-color: var(--color6);
+    margin-inline: 80px;
+}
+
+legend{
+    color : var(--color6);
+    font-size : 1.5rem;
+}
+
+h3{
+    color : var(--color6);
+    font-size : 3rem;
+}
+
+.title{
+    color: white;
+}
+
+.title2{
+    color: white;
+    font-size : 2rem;
+}
+

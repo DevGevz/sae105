@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informations lignes</title>
+    <link rel="stylesheet" href="./css/styleNav.css">
+    <link rel="stylesheet" href="./css/styleInfo.css">
+    <link rel="icon" href="./img/bus.png">
+    <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.7.1/jquery.min.js" type="text/javascript"></script>
+    <script src="./js/scriptInfo.js"></script>
+</head>
+<body>
+    <header>
+        <div class="entete">
+            <img src="./img/Logostan.png" alt="logo stan">
+            <h1>Le réseau de transport de la métropole du grand Nancy</h1>
+            <img src="./img/logonancy.png" alt="logo métropole grand nancy">
+        </div>
+        <h2>Reseaux stan</h2>
+        <nav>
+            <ul>
+                <li><a href="./index.html" id="lien1">Accueil</a></li>
+                <li><a href="./Informations.html" id="lien2">Informations lignes</a></li>
+                <li><a href="./Carte.html" id="lien3">Carte</a></li>
+                <li><a href="./aPropos.html" id="lien4">A propos</a></li>
+                <li><a href="./Contacts.html" id="lien5">Contacts</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="bloc">
+            <h3 class="title">Informations</h3>
+        </div>
+        <div class="tableau">
+            <h4 id="totalligne">
+                Nombre total de lignes référencés : <span id="NbTotalLigne">---</span>
+            </h4>
+            <h4 id="nbarret">
+                Nombre total d'arrêts : <span id="NbTotalArret">---</span>
+            </h4>
+            <h4 id="nbmoyen">
+                Nombre moyen d'arrêts : <span id="NbMoyenArret">---</span>
+            </h4>
+            <h4 id="longueur">
+                Longueur moyenne d'une ligne : <span id="LongeurMoyenneLigne">---</span>
+            </h4>
+            <h4 id="liste">Liste des arrêts par ligne :</h4>
+            <div id="ListeArretLigne"></div>
+            <img src="./img/PhotoBus.jpg" alt="bus" id="imagebus">
+            <h4 id="heure">
+                Heure de mise à jour des données : <span id="HeureMAJ">---</span>
+            </h4>
+        </div>
+    </main>
+    <footer>
+        &copy; Site réalisé par Chinggis STEMPF et Amélie PIERRE--DELACROIX
+    </footer>       
+</body>
+</html>

@@ -1,0 +1,35 @@
+:root{
+    --color1: #05bcd1; 
+    --color2: #e3f8ff4f;
+    --color3: #0a444c; 
+    --color4: #d8134e;
+    --color5: #4b0173;
+    --color6: #ffb10b;
+  }
+
+  h4{
+    color: var(--color6);
+    font-size: 2rem;
+    padding-top: 50px;
+}
+
+p{
+  color: var(--color1);
+}
+
+.propos{
+  background: none;
+  color: var(--color1);
+  font-size: 1rem;
+  text-decoration: underline;
+}
+
+.source{
+  background: none;
+  color: var(--color1);
+  text-align: left;
+  font-size: 1rem;
+  text-decoration: underline;
+  width: max-content;
+  padding: 0;
+}
